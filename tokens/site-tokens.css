@@ -1,0 +1,29 @@
+/* SHAO.RED · 站点设计令牌（唯一口径，2026-11-28 统一）
+ * 字体：只用一套黑体栈，禁宋体；DotFix 仅覆盖 U+00B7 中点，不是正文字体。
+ * 拉丁/数字点缀可保留 Georgia 前缀，西里尔需 DejaVu Serif 前缀。
+ */
+:root{
+  --font-sans:"DotFix","PingFang SC","Hiragino Sans GB","Microsoft YaHei",
+    "Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",
+    -apple-system,"Segoe UI",sans-serif;
+  --font-display:Georgia,var(--font-sans);
+
+  --red:#B81C22;
+  --red-dark:#8A1116;
+  --red-deep:#6E0D11;
+  --red-soft:#C8404A;
+  --gold:#C9A227;
+  --gold-dark:#B0731F;
+  --paper:#FAF8F3;
+
+  /* 论文正文口径 */
+  --jpaper-size:16.5px;
+  --jpaper-leading:1.85;
+  --jpaper-gap:13px;
+}
+.jpaper{
+  font-family:var(--font-sans);
+  font-size:var(--jpaper-size);
+  line-height:var(--jpaper-leading);
+}
+.jpaper p{margin-bottom:var(--jpaper-gap)}
